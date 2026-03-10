@@ -1,8 +1,8 @@
-\# Projet smartEngine - Groupe 9
+# Projet smartEngine - Groupe 9
 
 
 
-\## Contexte
+## Contexte
 
 Nous construisons smartEngine, un système de prédiction de churn pour RavenStack, un SaaS B2B.
 
@@ -12,19 +12,19 @@ Les données sont stockées dans /data/raw/.
 
 
 
-\## Conventions
+## Conventions
 
-\- Scripts Python -> /src/
+- Scripts Python -> /src/
 
-\- Rapports -> /outputs/
+- Rapports -> /outputs/
 
-\- Ne jamais modifier /data/raw/
+- Ne jamais modifier /data/raw/
 
-\- Tous les rapports sont en français
+- Tous les rapports sont en français
 
 
 
-\## Sprint en cours
+## Sprint en cours
 
 Sprint 1 - Découverte et mise en place
 
