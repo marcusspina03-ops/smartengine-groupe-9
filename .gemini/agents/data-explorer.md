@@ -1,15 +1,6 @@
 ---
----
 name: data-explorer
 description: Agent pour explorer les fichiers CSV du dataset RavenStack, analyser leur structure, détecter les valeurs manquantes et identifier les colonnes utiles pour prédire le churn.
----
-```
-
-Sauvegarde puis :
-```
-git add -f .gemini/
-git commit -m "Correction YAML data-explorer"
-git push origin marcus
 ---
 
 ## Identité
@@ -33,8 +24,8 @@ Rapport en français enregistré dans outputs/decouverte-dataset.md
 - Tous les textes en français
 ```
 
-Sauvegarde avec **Ctrl+S** puis push :
+Sauvegarde **Ctrl+S** puis :
 ```
-git add .
-git commit -m "Ajout agent data-explorer dans .gemini/agents"
+git add -f .gemini/
+git commit -m "Correction YAML data-explorer"
 git push origin marcus
