@@ -2,15 +2,15 @@
 
 ## 1. Présentation du client
 
-RavenStack est une entreprise SaaS B2B qui propose une plateforme de gestion de projets destinée aux équipes techniques.  
-La solution est accessible en ligne via abonnement et permet aux entreprises de gérer leurs projets, collaborer et suivre l’avancement des tâches.
+RavenStack est une entreprise SaaS B2B qui propose une plateforme de gestion de projets destinée principalement aux équipes techniques. La solution est accessible en ligne via abonnement et permet aux entreprises de planifier, organiser et suivre l’avancement de leurs projets.
 
-Le produit est commercialisé selon trois niveaux d’offres :
+La plateforme est proposée selon trois niveaux d’abonnement :
+
 - Starter
 - Growth
 - Enterprise
 
-Comme beaucoup d’entreprises SaaS, RavenStack fonctionne avec un modèle d’abonnement mensuel, ce qui signifie que la fidélisation des clients est essentielle pour maintenir et augmenter le revenu récurrent.
+Ces différentes offres permettent de s’adapter à la taille et aux besoins des entreprises clientes.
 
 ---
 
@@ -18,109 +18,113 @@ Comme beaucoup d’entreprises SaaS, RavenStack fonctionne avec un modèle d’a
 
 RavenStack rencontre un problème de **churn**, c’est-à-dire que certains clients résilient leur abonnement chaque mois.
 
-Chaque résiliation entraîne une perte de **MRR (Monthly Recurring Revenue)**, qui correspond au revenu mensuel généré par les abonnements actifs.
+Dans un modèle SaaS basé sur l’abonnement, chaque résiliation représente une perte de revenu récurrent pour l’entreprise. Cette perte est mesurée à travers le **MRR (Monthly Recurring Revenue)**, qui correspond au chiffre d’affaires mensuel généré par les abonnements actifs.
 
-Le problème pour l’entreprise est que ces résiliations sont difficiles à anticiper.  
-Sans outil d’analyse, les équipes ne peuvent pas identifier à l’avance les clients qui risquent de quitter la plateforme.
+Le principal défi pour RavenStack est d’identifier à l’avance les clients qui risquent de quitter la plateforme afin de pouvoir intervenir avant la résiliation.
 
 ---
 
 ## 3. Solution proposée : smartEngine
 
-Pour répondre à ce problème, nous développons **smartEngine**, un système intelligent capable de prédire le churn des clients.
+Pour répondre à cette problématique, nous allons développer **smartEngine**, un système intelligent de prédiction du churn.
 
-Le système analysera les données clients fournies par RavenStack afin de :
+Ce système analysera les données d’utilisation de la plateforme afin de détecter les signaux indiquant qu’un client pourrait résilier son abonnement.
 
-- analyser l’activité des comptes
-- identifier les signaux annonciateurs d’un risque de résiliation
-- attribuer un score de churn à chaque client
-- permettre aux équipes Customer Success d’identifier les comptes à risque
+Les objectifs du système sont :
 
-Les résultats seront présentés dans un **dashboard interactif** afin d’aider les équipes à prioriser les actions de rétention.
+- analyser les données clients
+- identifier les comportements indiquant un risque de churn
+- attribuer un score de risque à chaque compte
+- fournir ces informations aux équipes Customer Success
+
+Les résultats seront visualisés dans un **dashboard interactif** permettant aux équipes de prioriser les actions de rétention.
 
 ---
 
-# 4. Modèle économique SaaS B2B
+## 4. Le modèle économique SaaS B2B
 
-Le modèle **SaaS B2B (Software as a Service Business to Business)** consiste à proposer un logiciel accessible en ligne via abonnement à des entreprises.
+Le modèle **SaaS B2B (Software as a Service Business to Business)** consiste à fournir un logiciel accessible en ligne via un abonnement payé par des entreprises.
 
-Les clients paient généralement un abonnement mensuel ou annuel pour accéder au service.
+Contrairement aux logiciels traditionnels installés localement, les solutions SaaS sont hébergées dans le cloud et accessibles depuis un navigateur web.
 
-### Métriques clés du SaaS
+### Les principales métriques d’un SaaS
 
-Plusieurs indicateurs sont utilisés pour mesurer la performance d’un SaaS :
+Plusieurs indicateurs permettent de mesurer la performance d’une entreprise SaaS :
 
 - **MRR (Monthly Recurring Revenue)** : revenu mensuel récurrent généré par les abonnements
 - **ARR (Annual Recurring Revenue)** : revenu annuel récurrent
-- **Churn rate** : taux de clients perdus sur une période
-- **Customer Lifetime Value (LTV)** : valeur totale générée par un client pendant toute la durée de sa relation avec l’entreprise
+- **Churn rate** : taux de clients qui résilient leur abonnement
+- **Customer Lifetime Value (LTV)** : valeur totale générée par un client sur toute la durée de la relation
 - **Customer Acquisition Cost (CAC)** : coût moyen pour acquérir un nouveau client
 
-Le churn est une métrique particulièrement importante car un taux élevé peut fortement impacter la croissance de l’entreprise.
+Le churn est une métrique essentielle car un taux de résiliation élevé peut fortement impacter la croissance de l’entreprise.
 
 ---
 
-# 5. Parcours client dans un SaaS
+## 5. Parcours client dans un SaaS
 
-Le parcours client dans un SaaS se déroule généralement en plusieurs étapes :
+Le parcours client dans un SaaS se compose généralement de plusieurs étapes :
 
 1. **Acquisition**  
-   Le client découvre le produit et s’inscrit.
+   Le client découvre la plateforme et s’inscrit.
 
 2. **Onboarding**  
-   Le client prend en main la plateforme et apprend à utiliser les fonctionnalités.
+   Le client découvre les fonctionnalités et apprend à utiliser la plateforme.
 
 3. **Adoption**  
    Le client utilise régulièrement le produit et l’intègre dans ses processus de travail.
 
 4. **Engagement et fidélisation**  
-   Le client continue à utiliser la solution et renouvelle son abonnement.
+   Le client continue d’utiliser la plateforme et renouvelle son abonnement.
 
-5. **Churn (résiliation)**  
-   Le client décide d’arrêter son abonnement.
+5. **Churn**  
+   Le client décide de résilier son abonnement.
 
-Le problème de churn apparaît généralement **après la phase d’adoption**, lorsque l’usage du produit diminue ou que le client ne perçoit plus suffisamment de valeur.
+Le problème de churn intervient généralement après la phase d’adoption lorsque l’usage du produit diminue ou lorsque le client ne perçoit plus suffisamment de valeur.
 
 ---
 
-# 6. Rôle de l’équipe Customer Success
+## 6. Rôle de l’équipe Customer Success
 
 L’équipe **Customer Success** est responsable de la relation client après la vente.
 
-Son objectif principal est de s’assurer que les clients utilisent efficacement la plateforme et qu’ils obtiennent de la valeur grâce au produit.
+Son objectif principal est d’aider les clients à tirer le maximum de valeur du produit afin d’améliorer leur satisfaction et réduire le risque de résiliation.
 
-Les missions principales d’une équipe Customer Success sont :
+Les principales missions de l’équipe Customer Success sont :
 
 - accompagner les clients dans l’utilisation du produit
 - répondre aux questions et résoudre les problèmes
 - suivre l’utilisation de la plateforme
 - détecter les signes de désengagement
-- mettre en place des actions pour améliorer la rétention
+- mettre en place des actions de rétention
 
-Dans le cadre du projet smartEngine, les équipes Customer Success utiliseront le score de churn pour identifier les clients à risque et intervenir avant qu’ils ne résilient leur abonnement.
+Dans le cadre du projet smartEngine, les équipes Customer Success pourront utiliser les scores de churn pour identifier les clients à risque et intervenir rapidement.
 
 ---
 
-# 7. Canaux de communication d’un SaaS B2B
+## 7. Canaux de communication utilisés par un SaaS B2B
 
-Les entreprises SaaS utilisent plusieurs canaux pour communiquer avec leurs clients :
+Les entreprises SaaS utilisent différents canaux pour communiquer avec leurs clients :
 
 - email
 - chat en ligne
 - support technique via tickets
-- appels ou visioconférences
+- appels téléphoniques ou visioconférences
 - webinaires et formations
-- documentation en ligne et base de connaissances
+- documentation et base de connaissances
 
-Ces canaux permettent d’accompagner les clients tout au long de leur utilisation du produit et d’améliorer leur satisfaction.
+Ces canaux permettent d’accompagner les clients dans leur utilisation du produit et d’améliorer leur satisfaction.
 
 ---
 
-# 8. Critères de succès du projet
+## 8. Critères de succès du projet
 
 Le projet smartEngine sera considéré comme réussi si plusieurs objectifs mesurables sont atteints :
 
 1. Le modèle prédictif est capable d’identifier les clients à risque avec une précision d’au moins **75 %**.
-2. Les équipes Customer Success disposent d’un **dashboard clair permettant de visualiser les comptes à risque**.
+
+2. Les équipes Customer Success disposent d’un **dashboard clair permettant d’identifier rapidement les comptes à risque**.
+
 3. Le système permet de **prioriser les actions de rétention** sur les clients les plus susceptibles de churn.
-4. Les alertes générées permettent d’intervenir **avant la résiliation effective d’un client**.
+
+4. Les alertes générées permettent d’intervenir **avant la résiliation effective des clients**.
