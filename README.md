@@ -126,3 +126,6 @@ L’agent `data-explorer` permet d’analyser automatiquement les fichiers CSV a
 Projet réalisé par le **Groupe 9 – MSc2 Manager Data Marketing**.
 
 Ce dépôt contient l’ensemble des livrables du projet smartEngine.
+
+## Lien Backlog
+https://www.notion.so/Backlog-Sprint-1-smartEngine-3207cefd735e8024928ddb5b5a5c5226?source=copy_link
