@@ -86,7 +86,7 @@ docs/exploration-florian/
 
 ---
 
-## Sprint en cours
+## Sprint 1 terminé 
 
 **Sprint 1 – Découverte et mise en place**
 
@@ -123,11 +123,6 @@ Le projet utilise les outils suivants :
 
 - Tous les rapports sont en français
 
-
-
-## Sprint terminé 
-
-Sprint 1 - Découverte et mise en place
 
 ## Sprint en cours
 
