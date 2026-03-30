@@ -111,18 +111,6 @@ Le projet utilise les outils suivants :
 * **Streamlit** – création de dashboards
 * **n8n** – automatisation de workflows
 * **GitHub** – gestion du code et collaboration
-# Projet smartEngine - Groupe 9
-
-
-
-## Contexte
-
-Nous construisons smartEngine, un système de prédiction de churn pour RavenStack, un SaaS B2B.
-
-
-
-Les données sont stockées dans /data/raw/.
-
 
 
 ## Conventions
@@ -137,7 +125,62 @@ Les données sont stockées dans /data/raw/.
 
 
 
-## Sprint en cours
+## Sprint terminé 
 
 Sprint 1 - Découverte et mise en place
+
+## Sprint en cours
+
+ Sprint 2 - Traitement des données
+
+## Rôles Sprint 2
+- Scrum Master : Marcus
+- Product Owner : Florian
+- Développeurs IA : Mehdi, Sacha
+
+## Conventions
+- Scripts Python -> /src/
+- Rapports -> /outputs/
+- Données transformées -> /data/processed/
+- Ne jamais modifier /data/raw/
+- Tous les rapports sont en français
+
+## Ce qui a été fait au Sprint 1
+- Dépôt GitHub structuré avec branches par membre
+- Veille outils réalisée (docs/veille-outils.md)
+- Brief client reformulé (docs/brief-client.md)
+- Dataset exploré via Gemini CLI
+- Agent d'exploration créé (.gemini/agents/data-explorer.md)
+- Dossier de conception section 1 rédigé
+
+## Fichiers importants
+- Données brutes : /data/raw/ (ne jamais modifier)
+- Données transformées : /data/processed/analytics.csv
+- Scripts Python : /src/
+- Rapports : /outputs/
+- Agents : /.gemini/agents/
+
+## Table analytique à produire
+data/processed/analytics.csv
+Une ligne par account_id avec toutes les variables utiles pour prédire le churn.
+
+## Objectif du Sprint 2
+Transformer les données brutes en une table analytique prête pour la modélisation. À la fin du sprint :
+- Les 5 CSV sont nettoyés et documentés
+- Une table analytique unique existe dans data/processed/analytics.csv
+- Les features utiles pour prédire le churn sont créées et justifiées
+
+## Étapes du Sprint 2
+1. Nettoyage des données (valeurs manquantes, doublons, outliers, types)
+2. Construction de la table analytique (jointure des 5 CSV, 1 ligne par account_id)
+3. Feature engineering (variables comportementales, tendances, ratios)
+
+## Les 5 fichiers CSV
+- accounts.csv : données des comptes clients (secteur, taille, plan)
+- subscriptions.csv : historique des abonnements
+- feature_usage.csv : utilisation mensuelle des fonctionnalités
+- support_tickets.csv : tickets de support
+- churn_events.csv : dates et motifs de résiliation (variable cible)
+``
+
 
