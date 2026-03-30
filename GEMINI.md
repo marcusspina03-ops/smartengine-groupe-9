@@ -111,18 +111,6 @@ Le projet utilise les outils suivants :
 * **Streamlit** – création de dashboards
 * **n8n** – automatisation de workflows
 * **GitHub** – gestion du code et collaboration
-# Projet smartEngine - Groupe 9
-
-
-
-## Contexte
-
-Nous construisons smartEngine, un système de prédiction de churn pour RavenStack, un SaaS B2B.
-
-
-
-Les données sont stockées dans /data/raw/.
-
 
 
 ## Conventions
