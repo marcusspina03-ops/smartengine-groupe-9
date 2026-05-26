@@ -1,0 +1,501 @@
+account_id,churn_score,risk_level,mrr,plan_tier,anciennete_en_mois,tendance_sur_3_mois,jours_depuis_derniere_connexion,nombre_total_tickets,nombre_tickets_critiques,moyenne_usage,quadrant,quadrant_label,recommended_action
+A-4814a3,0.9998,high,4263.0,Basic,0.1,1.223736263736264,19,4.0,2.0,9.679245283018869,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-592832,0.9995,high,665.0,Basic,0.2,1.0595690747782005,3,2.0,1.0,10.34065934065934,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-7f29a7,0.9939,high,779.0,Basic,0.2,0.7956989247311826,7,1.0,1.0,10.0,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-fce879,0.9893,high,627.0,Pro,0.1,1.1629955947136563,18,2.0,1.0,10.458333333333334,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-a33200,0.9822,high,5771.0,Basic,0.2,0.7702078521939955,2,3.0,1.0,9.24,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-e351e1,0.9771,high,627.0,Enterprise,0.1,1.0227272727272727,28,2.0,1.0,9.826086956521738,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-8b0451,0.972,high,779.0,Enterprise,0.3,1.0913140311804008,4,5.0,3.0,10.12962962962963,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-e60f9d,0.9631,high,1421.0,Basic,0.5,0.8751046025104603,4,2.0,2.0,9.947368421052632,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-eb1312,0.9556,high,1225.0,Pro,0.4,1.0427489177489178,26,1.0,0.0,9.89090909090909,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-443b7c,0.9409,high,684.0,Enterprise,0.5,1.1816745655608214,14,8.0,6.0,9.88679245283019,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-2789e3,0.9375,high,627.0,Enterprise,0.4,0.9938900203665988,18,1.0,0.0,10.22222222222222,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-0a282f,0.8924,high,1194.0,Basic,1.0,0.9551495016611296,16,2.0,1.0,9.958333333333334,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-781cc0,0.8911,high,646.0,Pro,0.9,0.9965899403239556,6,3.0,2.0,9.849315068493151,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-d535f6,0.8846,high,2388.0,Basic,0.3,0.979381443298969,5,0.0,0.0,10.181818181818182,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-a09355,0.8175,high,735.0,Basic,1.3,1.1614238410596027,11,5.0,3.0,10.044776119402986,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-378b99,0.7794,high,1292.0,Pro,0.7,0.8717948717948718,29,6.0,1.0,9.6,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-4d1e75,0.76,high,980.0,Basic,0.8,1.037593984962406,1,2.0,0.0,9.555555555555555,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-7dacce,0.7561,high,2587.0,Enterprise,0.7,1.0487394957983194,2,4.0,4.0,9.975609756097562,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-038089,0.7558,high,1764.0,Pro,3.2,1.0476190476190477,7,6.0,2.0,10.578947368421051,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-09316c,0.7439,high,13930.0,Enterprise,0.4,1.0,17,2.0,1.0,10.428571428571429,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-5a92e7,0.7133,high,1372.0,Pro,3.6,0.8897767630644344,23,6.0,4.0,10.575342465753424,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-f3ff05,0.7042,high,1715.0,Enterprise,2.0,0.9070935342121784,4,3.0,1.0,10.266666666666667,critical,Risque élevé / Valeur élevée,Appel CSM immédiat + offre de rétention personnalisée (< 24h)
+A-625d0b,0.9926,high,0.0,Basic,0.2,0.8468571428571429,11,4.0,3.0,9.391304347826088,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-0532a9,0.9922,high,361.0,Pro,0.2,0.9779750164365548,3,7.0,1.0,9.613636363636363,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-2f6a32,0.9167,high,361.0,Basic,0.5,0.9435897435897436,5,2.0,0.0,9.983050847457626,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-bc87bc,0.8743,high,342.0,Pro,0.7,1.104304635761589,12,5.0,3.0,10.483870967741936,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-fd7ad3,0.8691,high,0.0,Enterprise,0.0,0.8068432671081678,8,6.0,4.0,10.215686274509803,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-e4bf56,0.8635,high,0.0,Pro,0.0,0.8215767634854771,4,8.0,6.0,10.72,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-22f2df,0.8507,high,0.0,Basic,0.0,0.956268221574344,18,5.0,5.0,10.666666666666666,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-0be015,0.8504,high,0.0,Pro,0.0,1.1666666666666663,3,5.0,3.0,10.416666666666666,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-3a7284,0.8449,high,0.0,Enterprise,0.0,1.0839445802770986,17,3.0,3.0,9.882352941176473,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-427b69,0.8397,high,0.0,Basic,0.8,1.0635504201680672,31,2.0,1.0,10.147540983606556,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-0b0d6d,0.8375,high,0.0,Pro,0.0,1.0389408099688473,3,4.0,3.0,9.363636363636363,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-c1e51e,0.8298,high,0.0,Basic,0.0,0.7775862068965518,1,4.0,4.0,10.4,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-7c6b6b,0.827,high,0.0,Basic,0.0,0.8288288288288289,3,5.0,2.0,9.096774193548388,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-c42f1f,0.8229,high,539.0,Pro,2.1,0.8080808080808081,2,9.0,4.0,9.727272727272728,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-104f1a,0.8216,high,0.0,Pro,1.0,0.8491834774255523,37,4.0,1.0,10.08108108108108,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-d3c88e,0.8164,high,0.0,Pro,0.0,1.395748671459831,2,3.0,3.0,10.22222222222222,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-309e54,0.8161,high,0.0,Pro,0.0,0.7427536231884058,16,5.0,3.0,9.866666666666667,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-9077b0,0.8158,high,38.0,Basic,1.2,1.1236338797814207,4,3.0,3.0,10.69767441860465,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-ced9aa,0.8146,high,0.0,Enterprise,0.0,0.889397406559878,10,7.0,2.0,9.8,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-139c3b,0.8047,high,0.0,Enterprise,0.0,1.111111111111111,24,7.0,4.0,10.971428571428572,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-ce550d,0.8044,high,0.0,Enterprise,0.0,0.923974540311174,31,6.0,4.0,10.23913043478261,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-17939a,0.801,high,0.0,Basic,0.0,1.1827089337175791,12,7.0,5.0,9.325581395348838,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-89ee83,0.7971,high,0.0,Pro,0.0,0.9985925404644616,2,4.0,2.0,9.44,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-fda07f,0.7947,high,133.0,Basic,1.2,1.0834661354581674,3,5.0,3.0,10.389830508474576,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-b54c01,0.7942,high,0.0,Enterprise,0.0,0.594059405940594,32,5.0,1.0,9.904761904761903,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-1ac5e0,0.7932,high,0.0,Basic,0.0,0.8571428571428571,18,7.0,4.0,10.122448979591836,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-de24d5,0.7916,high,0.0,Enterprise,0.0,1.125,7,6.0,2.0,10.212765957446807,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-cc1d8d,0.7877,high,0.0,Pro,0.0,0.9381578947368422,2,5.0,2.0,9.803571428571429,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-0f6450,0.7872,high,0.0,Pro,0.0,0.9081545064377682,6,8.0,1.0,10.03921568627451,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-712426,0.7869,high,0.0,Enterprise,0.0,0.9123434704830052,4,5.0,2.0,9.9375,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-854864,0.7864,high,0.0,Enterprise,0.0,0.6769230769230768,40,5.0,2.0,10.333333333333334,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-671f31,0.786,high,0.0,Basic,0.0,0.8350515463917525,10,7.0,5.0,10.142857142857142,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-4e44e8,0.7857,high,0.0,Enterprise,1.3,1.094128787878788,10,3.0,1.0,10.11111111111111,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-533452,0.7822,high,0.0,Pro,0.0,1.0584869675778767,30,4.0,2.0,9.642857142857142,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-149a69,0.7822,high,0.0,Basic,0.0,0.7120418848167539,45,6.0,4.0,11.555555555555555,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-ab438f,0.7819,high,0.0,Enterprise,0.0,0.8761904761904761,4,2.0,2.0,10.303030303030305,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-86cdb4,0.7754,high,0.0,Basic,0.0,0.7478005865102639,13,3.0,2.0,9.763157894736842,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-c16cf7,0.7744,high,0.0,Pro,0.0,0.96824480369515,5,2.0,0.0,10.019607843137257,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-118f1c,0.7665,high,0.0,Pro,0.0,0.859375,1,1.0,0.0,9.583333333333334,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-524364,0.7644,high,0.0,Enterprise,0.0,1.352112676056338,8,2.0,1.0,9.115384615384617,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-310452,0.7616,high,0.0,Enterprise,0.0,1.1366279069767442,6,4.0,1.0,10.478260869565217,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-fabe19,0.7606,high,0.0,Enterprise,0.0,1.045643153526971,29,3.0,3.0,10.107142857142858,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-1b7577,0.7595,high,0.0,Pro,0.0,0.9026258205689278,18,5.0,3.0,10.23076923076923,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-b78bf8,0.7542,high,0.0,Pro,0.0,0.9688073394495412,2,3.0,2.0,9.86842105263158,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-0aaf6e,0.7541,high,0.0,Enterprise,3.5,0.7743362831858407,4,4.0,1.0,10.458333333333334,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-6965e1,0.7538,high,0.0,Basic,0.0,1.016599597585513,2,3.0,1.0,10.6,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-88c6ca,0.7476,high,0.0,Basic,0.0,0.9433962264150944,9,1.0,1.0,10.486486486486486,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-700ade,0.7469,high,0.0,Enterprise,0.0,0.8074468085106383,23,3.0,2.0,9.925925925925926,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-8ae3fc,0.744,high,441.0,Pro,2.5,1.2407718120805369,28,4.0,4.0,10.575757575757576,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-396e5f,0.7432,high,0.0,Enterprise,0.0,0.9095744680851064,7,4.0,3.0,9.755555555555556,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-f9cc74,0.7401,high,0.0,Enterprise,0.0,1.022099447513812,8,4.0,0.0,9.813953488372093,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-6a7c9d,0.7376,high,0.0,Enterprise,0.0,1.0434782608695652,24,3.0,2.0,9.6875,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-463db0,0.7367,high,0.0,Basic,0.0,0.7733585858585857,17,5.0,2.0,10.096774193548388,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-db5e9e,0.7364,high,0.0,Basic,0.0,1.0652050113895215,11,2.0,0.0,10.31372549019608,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-d26ab4,0.7364,high,0.0,Basic,0.0,0.7254901960784313,10,2.0,1.0,9.9,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-cd458b,0.7345,high,513.0,Basic,2.7,0.8638432887294799,5,4.0,4.0,10.41095890410959,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-39ddf4,0.7335,high,0.0,Enterprise,0.0,0.9835634451019069,22,4.0,3.0,9.906976744186046,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-b07b56,0.7298,high,0.0,Pro,0.0,1.2302915766738662,12,3.0,3.0,9.75438596491228,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-5790f4,0.727,high,0.0,Pro,0.0,0.9566929133858268,19,3.0,0.0,9.35483870967742,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-bbc346,0.7263,high,0.0,Enterprise,1.0,1.158110882956879,5,3.0,1.0,10.6,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-5fe118,0.7174,high,0.0,Enterprise,0.0,0.5868263473053892,13,1.0,1.0,11.058823529411764,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-c16101,0.717,high,304.0,Basic,0.8,0.9349981637899376,26,3.0,3.0,10.133333333333333,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-66224b,0.7144,high,0.0,Pro,0.0,1.0,11,4.0,2.0,10.25,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-bd4513,0.7141,high,0.0,Enterprise,0.0,0.9068627450980392,4,2.0,0.0,10.023255813953488,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-0f7d77,0.7107,high,0.0,Pro,0.0,1.216589861751152,74,5.0,3.0,10.041666666666666,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-0651a4,0.7094,high,0.0,Pro,0.0,1.1033398821218074,34,4.0,4.0,9.87719298245614,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-7a0d69,0.7082,high,196.0,Enterprise,2.4,1.1124121779859484,10,2.0,2.0,9.923076923076923,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-e4144b,0.7028,high,0.0,Pro,0.0,1.2340764331210192,2,3.0,2.0,10.4,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-34ea2f,0.7023,high,0.0,Enterprise,0.9,1.1105022831050229,6,7.0,3.0,9.808510638297872,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-cea1f0,0.7015,high,392.0,Pro,4.0,1.066193853427896,30,4.0,2.0,10.404255319148936,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-82d8a6,0.7003,high,0.0,Basic,0.0,0.9580729691594436,15,3.0,2.0,9.133333333333333,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-8bde0c,0.7002,high,0.0,Basic,0.0,0.7857777777777778,9,2.0,1.0,9.780821917808218,automate,Risque élevé / Valeur faible,Séquence email automatisée + webinaire de réengagement
+A-58b9ff,0.6998,medium,3087.0,Enterprise,3.5,1.0853813559322034,5,2.0,0.0,10.192982456140353,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-c37cab,0.6666,medium,570.0,Pro,2.1,0.9200438116100766,7,4.0,2.0,10.220338983050848,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-0a62f5,0.6657,medium,3184.0,Pro,0.5,0.7568807339449541,60,1.0,1.0,9.708333333333334,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-6f8ad2,0.6638,medium,551.0,Basic,2.3,1.033878504672897,1,2.0,2.0,10.776315789473683,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-a45270,0.6559,medium,551.0,Enterprise,2.7,0.9164319248826291,36,2.0,2.0,10.409090909090908,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-600734,0.6498,medium,551.0,Pro,8.6,0.9465791940018744,6,7.0,5.0,9.60655737704918,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-712f1c,0.6474,medium,1862.0,Basic,8.9,0.9594930979859698,1,6.0,3.0,9.209677419354838,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-d82ef9,0.6442,medium,1274.0,Basic,2.6,1.0264976958525347,6,3.0,2.0,9.933333333333334,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-5ed98d,0.6353,medium,1176.0,Basic,3.1,0.4700854700854701,70,5.0,2.0,10.391304347826088,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-42b791,0.6329,medium,1421.0,Pro,3.7,1.0448979591836731,10,3.0,2.0,10.25925925925926,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-0cc442,0.6325,medium,855.0,Basic,2.2,0.8422680412371133,5,3.0,1.0,9.970149253731345,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-e7a1e2,0.6206,medium,2388.0,Enterprise,2.4,0.9695817490494296,13,1.0,0.0,10.275862068965518,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-241e75,0.6133,medium,637.0,Enterprise,2.7,1.1804878048780487,8,4.0,1.0,9.458333333333334,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-96bbc6,0.5955,medium,3136.0,Enterprise,4.3,0.8033222591362127,4,3.0,1.0,9.444444444444445,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-5247b3,0.5943,medium,784.0,Pro,6.3,1.19572192513369,14,5.0,4.0,10.27777777777778,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-7cfe77,0.5816,medium,3381.0,Pro,2.1,1.1503067484662577,9,6.0,3.0,11.058823529411764,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-d27f50,0.5805,medium,2156.0,Enterprise,2.3,0.6600660066006602,16,4.0,2.0,9.86046511627907,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-2d1036,0.5801,medium,3381.0,Pro,3.0,1.043639053254438,8,4.0,1.0,10.0,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-342303,0.5747,medium,1372.0,Pro,5.0,0.8169934640522877,24,3.0,2.0,9.76923076923077,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-e2cd1b,0.5745,medium,2205.0,Enterprise,7.3,1.0028818443804033,19,5.0,3.0,9.642857142857142,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-296d7c,0.5733,medium,784.0,Enterprise,8.0,1.2328767123287672,5,5.0,2.0,11.066666666666666,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-7c83a1,0.5697,medium,588.0,Pro,4.6,1.1476091476091477,5,4.0,2.0,10.185185185185183,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-bc4d48,0.5615,medium,1715.0,Pro,3.2,1.2666666666666666,37,5.0,3.0,10.275862068965518,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-90a8c8,0.558,medium,5572.0,Pro,1.2,1.0642303433001108,3,4.0,2.0,9.81081081081081,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-d62e02,0.5518,medium,1990.0,Pro,0.9,1.0293209876543208,59,1.0,1.0,9.423076923076923,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-a2485e,0.5484,medium,3332.0,Pro,1.8,0.7951807228915663,22,0.0,0.0,11.125,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-08e34e,0.5481,medium,686.0,Basic,3.0,1.148148148148148,23,3.0,1.0,10.10909090909091,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-22d9d2,0.5461,medium,1470.0,Pro,6.2,1.1052009456264775,1,5.0,3.0,10.40625,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-6dee43,0.5457,medium,2695.0,Basic,11.3,0.8282828282828282,22,4.0,4.0,9.71111111111111,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-0e966d,0.5432,medium,637.0,Basic,3.1,1.0062893081761006,23,2.0,1.0,9.942307692307692,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-bb1eaa,0.5399,medium,4179.0,Basic,3.1,0.9285714285714286,2,6.0,5.0,9.642857142857142,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-3f9cc0,0.539,medium,5970.0,Basic,3.3,0.8188585607940446,1,4.0,3.0,9.725,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-ac85cd,0.5389,medium,1007.0,Enterprise,2.0,0.8571428571428572,4,3.0,0.0,9.75925925925926,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-65a46c,0.5366,medium,637.0,Pro,6.9,1.1904761904761905,7,6.0,4.0,9.533333333333331,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-96215d,0.5357,medium,3184.0,Enterprise,1.5,0.8984375,22,1.0,1.0,10.928571428571429,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-e98302,0.5344,medium,646.0,Enterprise,8.3,0.6625,23,8.0,4.0,9.0,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-d4ac0e,0.5327,medium,551.0,Basic,4.7,0.8833333333333334,8,3.0,2.0,9.898550724637682,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-bd4708,0.5295,medium,703.0,Pro,2.3,1.0011627906976746,22,2.0,1.0,10.24074074074074,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-92a3af,0.5287,medium,5373.0,Enterprise,2.3,0.99609375,20,4.0,1.0,10.660714285714286,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-86fc1d,0.5247,medium,5572.0,Basic,1.8,0.8175182481751824,18,4.0,4.0,9.612903225806452,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-ad64c6,0.5083,medium,588.0,Pro,6.8,0.7311827956989247,16,2.0,1.0,10.63157894736842,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-4a267b,0.5053,medium,2254.0,Pro,4.8,1.088235294117647,13,4.0,2.0,9.767441860465116,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-bcf87c,0.5047,medium,1990.0,Pro,2.3,1.1412337662337662,39,2.0,0.0,9.466666666666669,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-c222ab,0.5046,medium,6368.0,Pro,1.2,0.9617161716171618,3,1.0,1.0,9.72222222222222,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-f92792,0.4999,medium,4776.0,Pro,2.8,1.3739266198282591,24,1.0,0.0,9.936170212765957,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-7da956,0.4973,medium,2786.0,Pro,3.5,0.8710157879058683,5,3.0,1.0,10.674418604651162,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-50f3f7,0.4966,medium,589.0,Basic,8.9,0.9002057613168724,3,6.0,2.0,9.586206896551724,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-812c5b,0.4932,medium,1045.0,Basic,5.9,0.9274563820018364,2,4.0,3.0,9.802469135802468,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-f45426,0.4844,medium,1791.0,Basic,1.9,0.97323600973236,2,3.0,2.0,10.224489795918368,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-82861f,0.4827,medium,779.0,Basic,4.5,0.8853571428571428,9,4.0,2.0,9.266666666666667,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-54d94a,0.4803,medium,1323.0,Basic,10.1,1.0294041113713244,23,4.0,0.0,9.98076923076923,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-a0ca4e,0.4796,medium,2401.0,Pro,6.5,0.7630121816168327,11,5.0,1.0,9.424242424242424,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-b2af2e,0.4792,medium,882.0,Enterprise,1.2,1.2727272727272727,62,2.0,0.0,9.6,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-39868b,0.4769,medium,1791.0,Pro,5.2,0.9512953367875648,4,6.0,2.0,11.227272727272728,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-e08cd3,0.4669,medium,3283.0,Pro,0.0,1.0,102,6.0,4.0,10.285714285714286,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-ae052e,0.4665,medium,1911.0,Basic,8.3,1.2,16,4.0,2.0,10.92,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-b3fe05,0.4641,medium,3383.0,Pro,3.8,0.9305135951661632,16,3.0,3.0,10.2,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-9bfc9f,0.4603,medium,2940.0,Pro,12.4,0.9231974921630094,7,6.0,3.0,10.2,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-8adedc,0.4603,medium,3332.0,Basic,7.3,1.2456140350877194,4,4.0,1.0,9.75,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-94f8c9,0.458,medium,2587.0,Basic,5.9,0.7116840113528855,2,3.0,2.0,9.924242424242424,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-4ef964,0.4574,medium,722.0,Pro,6.0,1.0507246376811594,6,2.0,1.0,9.6,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-f25509,0.4567,medium,6368.0,Enterprise,4.1,1.2574850299401197,25,6.0,4.0,9.61904761904762,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-51ec1b,0.4551,medium,3582.0,Enterprise,7.7,0.9871244635193134,5,3.0,1.0,10.11111111111111,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-560d27,0.4536,medium,4577.0,Pro,4.0,0.7940130409010077,2,4.0,0.0,9.98148148148148,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-ff79f2,0.4522,medium,4577.0,Basic,4.1,0.8359456635318705,8,2.0,0.0,9.82857142857143,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-856b1e,0.4511,medium,1764.0,Basic,11.0,1.0,11,5.0,0.0,10.0,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-1619f8,0.4458,medium,551.0,Pro,3.7,1.0425531914893618,1,2.0,0.0,10.18421052631579,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-6f50ae,0.4446,medium,931.0,Pro,10.7,1.130345264491606,1,2.0,0.0,9.59722222222222,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-34d880,0.4409,medium,779.0,Enterprise,5.5,0.8632152588555859,25,3.0,1.0,10.024390243902438,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-0baac2,0.4384,medium,5771.0,Enterprise,4.0,1.2215568862275448,45,6.0,4.0,9.944444444444445,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-b20d99,0.4384,medium,1323.0,Basic,8.2,0.975,8,2.0,0.0,9.969696969696969,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-ccc747,0.4377,medium,784.0,Pro,4.6,1.1904761904761905,34,4.0,1.0,9.428571428571429,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-a6d261,0.4364,medium,1274.0,Pro,9.6,1.0542398777692896,2,2.0,1.0,10.016949152542374,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-ffdfd5,0.4345,medium,4508.0,Basic,5.3,0.8529856386999244,3,0.0,0.0,9.977272727272728,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-7988d1,0.4306,medium,627.0,Basic,6.7,1.023489932885906,9,2.0,1.0,9.97222222222222,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-e83938,0.4266,medium,1519.0,Pro,7.8,0.9939698492462312,18,3.0,0.0,8.642857142857142,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-4c56c9,0.4239,medium,1791.0,Enterprise,4.6,0.8844086021505376,34,4.0,1.0,9.727272727272728,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-1f559b,0.4224,medium,882.0,Enterprise,9.7,1.1979166666666667,34,4.0,3.0,9.823529411764708,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-8ae05d,0.4127,medium,1634.0,Enterprise,4.0,1.137931034482759,41,1.0,1.0,9.75,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-eb7fac,0.4103,medium,1393.0,Enterprise,9.2,1.081081081081081,34,4.0,2.0,10.297872340425531,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-87aa7b,0.4079,medium,4776.0,Pro,4.3,1.1187817258883248,2,2.0,1.0,10.46774193548387,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-fd9422,0.4071,medium,1102.0,Pro,4.8,1.0189898989898991,19,5.0,2.0,10.628571428571428,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-dcc2f0,0.4051,medium,735.0,Basic,12.0,0.9742283950617284,1,2.0,1.0,10.942028985507246,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-35083d,0.3958,low,1225.0,Basic,16.0,1.0065814943863725,26,4.0,3.0,11.049180327868852,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-7e0a10,0.3945,low,874.0,Enterprise,10.1,0.9329758713136728,20,4.0,4.0,10.261904761904765,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-ce66f8,0.3939,low,1421.0,Pro,13.3,0.662291169451074,15,5.0,2.0,11.128205128205128,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-dcc3f1,0.3908,low,4378.0,Pro,9.2,0.9836065573770492,12,9.0,6.0,10.146341463414634,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-068fc6,0.39,low,1715.0,Enterprise,11.1,1.011494252873563,5,5.0,4.0,9.90566037735849,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-acb7f7,0.3891,low,1568.0,Basic,8.8,0.9379652605459058,8,3.0,1.0,9.510204081632653,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-902ef7,0.3878,low,16517.0,Enterprise,0.9,0.9708737864077668,8,2.0,2.0,10.25,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-3be56b,0.3847,low,703.0,Pro,10.3,1.2062706270627062,6,4.0,0.0,9.63265306122449,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-dfbd31,0.3801,low,2107.0,Enterprise,9.7,1.0660592255125283,4,5.0,2.0,11.408163265306122,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-30b4ca,0.3765,low,1634.0,Basic,4.3,0.8904109589041096,10,3.0,0.0,9.487179487179487,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-d922bf,0.3763,low,2985.0,Basic,11.1,0.9034267912772586,2,7.0,2.0,10.52777777777778,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-55f257,0.3747,low,4179.0,Basic,8.6,0.991277258566978,18,6.0,3.0,8.666666666666666,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-cdf020,0.3727,low,1127.0,Pro,10.0,1.036969696969697,18,4.0,2.0,9.542857142857144,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-b30291,0.3692,low,779.0,Basic,5.7,1.1005434782608696,9,1.0,1.0,10.69047619047619,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-b7b7b7,0.3692,low,4776.0,Basic,2.7,1.0338164251207729,5,3.0,0.0,10.42,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-558c72,0.3679,low,1463.0,Basic,15.7,0.941896024464832,36,4.0,2.0,9.84,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-68f37c,0.3557,low,735.0,Basic,14.3,0.9837962962962964,5,4.0,2.0,9.576271186440678,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-cbbe12,0.3535,low,2401.0,Enterprise,14.4,0.7981220657276995,28,6.0,4.0,8.1,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-71615e,0.3529,low,6368.0,Basic,3.2,1.154744525547445,19,1.0,0.0,10.076923076923077,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-95b24a,0.3522,low,722.0,Pro,14.6,0.8340292275574112,9,5.0,4.0,10.058823529411764,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-fa2041,0.3482,low,1029.0,Pro,3.7,0.7255813953488371,65,1.0,0.0,8.76923076923077,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-fdfc91,0.3481,low,2109.0,Basic,14.1,1.2373737373737372,13,4.0,4.0,10.074074074074074,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-c7ffc2,0.3449,low,570.0,Pro,16.3,0.9133516232281664,10,2.0,1.0,10.196428571428571,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-9f0b68,0.3443,low,2587.0,Basic,4.5,0.994475138121547,16,2.0,1.0,10.045454545454543,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-80eeb6,0.344,low,1225.0,Enterprise,14.6,1.0377358490566038,12,4.0,3.0,9.672131147540984,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-425e76,0.3434,low,1791.0,Enterprise,15.4,1.0191637630662025,2,5.0,3.0,9.13953488372093,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-f17767,0.3381,low,588.0,Enterprise,19.5,1.0491642084562438,14,3.0,2.0,10.34375,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-6e08f3,0.337,low,882.0,Basic,14.3,0.8827893175074184,16,2.0,1.0,9.46341463414634,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-f5641b,0.3357,low,6169.0,Pro,5.4,0.8536231884057971,44,4.0,3.0,10.942857142857145,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-7920cc,0.3338,low,741.0,Pro,10.2,0.9019607843137256,3,5.0,1.0,9.882352941176473,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-684255,0.3296,low,1791.0,Enterprise,5.6,1.0224948875255624,7,4.0,1.0,9.810344827586206,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-993085,0.3296,low,1617.0,Basic,13.9,0.9254032258064516,12,3.0,1.0,9.578125,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-69b156,0.3279,low,2587.0,Pro,9.2,1.085858585858586,31,7.0,4.0,10.0,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-151c9a,0.3269,low,2548.0,Enterprise,16.8,1.0930232558139534,1,2.0,1.0,10.892857142857142,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-e7beab,0.3251,low,2793.0,Enterprise,11.3,0.9523809523809524,64,6.0,2.0,10.470588235294118,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-43a9e3,0.325,low,882.0,Basic,12.4,1.1963525835866262,10,3.0,2.0,10.225806451612904,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-b7ef83,0.3226,low,995.0,Pro,3.6,1.1292870036101084,18,1.0,1.0,10.238095238095235,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-1986ca,0.3213,low,3980.0,Pro,14.9,0.9775280898876404,36,7.0,5.0,9.848484848484848,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-180abf,0.3203,low,1216.0,Pro,12.5,1.036756347101175,6,3.0,0.0,10.534883720930232,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-cb5333,0.3201,low,6567.0,Pro,6.0,1.022895622895623,6,4.0,2.0,9.61111111111111,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-cc102e,0.3199,low,2587.0,Enterprise,4.9,0.7628205128205129,26,3.0,1.0,9.0,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-ed510f,0.3195,low,2058.0,Basic,18.8,0.975,19,9.0,4.0,9.975,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-94c3cd,0.3172,low,855.0,Enterprise,8.8,1.220362622036262,20,4.0,2.0,9.785714285714286,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-c58f49,0.3166,low,13930.0,Enterprise,1.7,0.9006622516556292,15,3.0,2.0,9.382352941176473,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-716841,0.3141,low,2205.0,Pro,4.6,1.083941605839416,52,5.0,0.0,10.258064516129032,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-f1f639,0.3137,low,1791.0,Basic,15.0,0.5882352941176471,3,6.0,3.0,9.818181818181818,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-40de06,0.309,low,1140.0,Enterprise,16.0,0.92579185520362,7,3.0,1.0,9.947368421052632,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-10b8da,0.3075,low,1666.0,Enterprise,16.7,1.497326203208556,7,3.0,2.0,9.571428571428571,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-977ca0,0.3048,low,1715.0,Basic,19.3,1.1016393442622952,10,2.0,1.0,10.314285714285717,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-b9f5b1,0.304,low,817.0,Pro,18.7,1.0378457059679769,10,5.0,1.0,10.0,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-a1b80b,0.303,low,3184.0,Basic,6.7,1.12890625,15,4.0,1.0,10.175438596491228,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-4a4c2d,0.3006,low,1026.0,Enterprise,15.0,1.073989321128909,17,4.0,1.0,10.056603773584904,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-e5d6ab,0.297,low,741.0,Pro,16.7,1.1214470284237728,26,3.0,2.0,9.32258064516129,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-a865bd,0.2944,low,2744.0,Pro,8.5,1.3426573426573427,4,1.0,1.0,9.27777777777778,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-d77f4c,0.2932,low,4378.0,Pro,11.3,1.134736842105263,5,2.0,1.0,9.87719298245614,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-4c38bc,0.2932,low,7164.0,Basic,6.5,0.9156327543424316,8,3.0,2.0,10.17142857142857,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-8e47ca,0.2923,low,3781.0,Pro,7.1,0.9704383282364936,3,5.0,3.0,9.55813953488372,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-9779ad,0.2915,low,1960.0,Pro,5.8,0.995253164556962,13,1.0,1.0,9.289473684210526,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-883b7d,0.2884,low,9950.0,Basic,5.4,0.9539748953974896,17,5.0,4.0,9.907407407407408,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-20736a,0.2881,low,9950.0,Enterprise,4.8,0.7589743589743589,16,2.0,1.0,10.41025641025641,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-dbc825,0.2876,low,8955.0,Enterprise,8.4,1.136094674556213,4,5.0,3.0,10.0327868852459,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-81edc3,0.287,low,8756.0,Basic,10.8,1.2996219281663517,8,3.0,3.0,9.901639344262296,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-7641d3,0.2851,low,2989.0,Pro,17.7,0.8694063926940641,18,4.0,2.0,10.44186046511628,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-05f0e5,0.2851,low,1568.0,Basic,15.7,0.9180758017492712,20,3.0,2.0,10.314814814814817,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-ad296b,0.2849,low,7562.0,Pro,2.3,1.0526315789473684,8,3.0,2.0,9.555555555555555,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-7df7a7,0.2835,low,1393.0,Basic,19.8,0.7164179104477612,1,3.0,3.0,9.935897435897436,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-a8b49c,0.2825,low,2388.0,Basic,11.6,1.1167481662591687,4,1.0,0.0,9.92,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-9c18c4,0.2806,low,2189.0,Pro,13.8,0.9875,5,3.0,2.0,9.97872340425532,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-e3bd71,0.2805,low,779.0,Basic,18.0,0.9036231884057973,10,4.0,2.0,10.571428571428571,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-00bed1,0.2755,low,5572.0,Basic,10.5,0.994475138121547,3,4.0,4.0,10.043478260869565,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-bb2f49,0.2754,low,686.0,Pro,15.1,1.2852459016393445,24,3.0,2.0,10.22222222222222,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-9affe6,0.2719,low,833.0,Pro,17.9,1.0136986301369864,62,3.0,2.0,9.878048780487806,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-96e141,0.2711,low,4975.0,Basic,11.6,0.9460227272727272,3,5.0,3.0,9.709677419354838,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-9f9299,0.2709,low,5572.0,Enterprise,10.2,0.9572968933489912,3,3.0,1.0,9.941176470588236,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-5a3eb9,0.2704,low,836.0,Enterprise,12.4,0.8378547579298832,20,3.0,2.0,10.666666666666666,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-fe79a5,0.2701,low,4577.0,Basic,7.0,1.0784313725490198,18,3.0,1.0,10.310344827586206,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-1f0636,0.269,low,1995.0,Pro,7.1,0.8610954263128177,8,2.0,2.0,9.947368421052632,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-f03140,0.2685,low,5373.0,Pro,9.7,1.201312910284464,6,7.0,3.0,10.36,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-09540c,0.2659,low,1273.0,Basic,5.7,1.2471794871794872,21,2.0,1.0,10.791666666666666,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-ccb686,0.2596,low,10547.0,Basic,8.0,1.057610993657505,2,1.0,1.0,10.37037037037037,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-e61e98,0.2594,low,6766.0,Enterprise,10.9,0.867266414141414,11,5.0,2.0,9.60377358490566,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-855a48,0.2592,low,11940.0,Pro,8.0,0.9836065573770492,12,5.0,4.0,10.13953488372093,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-432483,0.2591,low,637.0,Pro,18.0,1.3473684210526315,14,1.0,1.0,9.945945945945946,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-3932db,0.2588,low,3781.0,Pro,9.7,1.2156646442360728,7,6.0,3.0,9.305555555555555,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-e1462e,0.2532,low,2254.0,Basic,18.0,0.9727941176470588,7,2.0,2.0,10.03125,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-c62e55,0.2505,low,2985.0,Basic,10.5,0.8458646616541353,32,4.0,2.0,10.51851851851852,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-544d0a,0.2483,low,12736.0,Basic,4.3,1.0826558265582655,20,2.0,1.0,10.947368421052632,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-67be94,0.2465,low,10348.0,Enterprise,13.1,0.8904593639575972,1,3.0,3.0,9.885714285714286,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-df1e44,0.2463,low,2388.0,Enterprise,6.8,0.9053968253968252,28,1.0,0.0,10.02777777777778,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-eb2fdc,0.2457,low,6169.0,Enterprise,7.2,1.074803149606299,3,5.0,0.0,9.893617021276595,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-cab532,0.2455,low,1127.0,Pro,17.4,0.9875192012288786,5,1.0,0.0,10.034090909090908,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-508199,0.2437,low,3781.0,Basic,8.0,1.4360730593607307,33,3.0,1.0,9.15,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-49b828,0.2407,low,686.0,Pro,16.7,1.0824489795918366,2,2.0,0.0,10.39655172413793,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-d49cc5,0.2397,low,950.0,Basic,7.6,1.0576923076923077,57,3.0,1.0,10.416666666666666,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-054577,0.2388,low,14925.0,Basic,5.0,0.788262910798122,23,1.0,1.0,9.644736842105264,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-ad3abd,0.2358,low,2156.0,Pro,18.5,0.7155963302752293,15,2.0,1.0,10.28,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-2bc93d,0.2343,low,551.0,Basic,14.5,0.9820497973364216,1,1.0,1.0,9.779661016949152,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-331424,0.2325,low,2189.0,Basic,8.9,1.087837837837838,26,2.0,0.0,10.77777777777778,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-32728c,0.2308,low,798.0,Pro,17.9,1.108695652173913,28,2.0,0.0,10.263157894736842,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-bad8c1,0.2297,low,1813.0,Basic,15.7,0.957095709570957,22,1.0,1.0,10.06060606060606,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-f19409,0.2261,low,1127.0,Basic,17.3,0.8383838383838383,6,2.0,0.0,10.692307692307692,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-86902e,0.2258,low,6766.0,Enterprise,14.4,0.9750566893424036,1,9.0,4.0,10.211538461538462,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-3c1a3f,0.2207,low,597.0,Pro,13.0,0.9906890130353818,13,4.0,1.0,9.409090909090908,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-970c97,0.2206,low,5572.0,Enterprise,6.9,1.0115606936416184,57,1.0,1.0,9.891891891891891,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-40906c,0.2201,low,4508.0,Basic,4.1,1.1063829787234043,22,2.0,0.0,10.928571428571429,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-0dbdc6,0.2198,low,1470.0,Pro,15.6,0.8864929619646602,12,3.0,0.0,9.804347826086955,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-2ebb4b,0.2185,low,2009.0,Basic,15.9,1.0745967741935485,41,2.0,1.0,9.604651162790695,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-6e7827,0.2164,low,2189.0,Basic,15.7,0.934931506849315,20,1.0,0.0,10.27777777777778,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-f19b24,0.2158,low,551.0,Pro,6.5,1.0,134,2.0,1.0,10.25,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-075038,0.2118,low,3383.0,Basic,14.6,0.9109311740890688,6,1.0,1.0,10.721311475409836,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-bbe56f,0.211,low,1029.0,Enterprise,13.1,1.0454545454545454,55,2.0,0.0,11.052631578947368,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-3d957b,0.2106,low,1387.0,Pro,2.6,1.0,140,3.0,3.0,9.214285714285714,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-089363,0.2085,low,1990.0,Basic,16.0,0.8798370672097761,14,3.0,1.0,10.092592592592592,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-b11cd0,0.2077,low,1274.0,Pro,19.5,1.0460251046025104,11,3.0,0.0,9.592592592592592,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-bece89,0.2068,low,5174.0,Pro,8.4,0.9473684210526316,36,4.0,2.0,9.428571428571429,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-faa28c,0.2068,low,9552.0,Enterprise,7.9,1.089403973509934,36,3.0,2.0,9.705882352941176,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-158f4e,0.2057,low,1159.0,Enterprise,16.0,1.180327868852459,29,5.0,3.0,9.333333333333334,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-9289f6,0.2057,low,3383.0,Enterprise,14.9,0.9736501079913606,27,4.0,2.0,9.40677966101695,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-7f8241,0.2049,low,1666.0,Pro,18.2,0.9533333333333334,7,1.0,0.0,9.476923076923075,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-779e4e,0.1904,low,1862.0,Basic,20.7,1.1384839650145773,6,4.0,3.0,9.125,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-7c4956,0.1894,low,1194.0,Enterprise,15.9,0.9272727272727272,17,2.0,2.0,10.256410256410255,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-712533,0.1812,low,3582.0,Pro,13.6,1.0331807780320366,1,3.0,0.0,10.434782608695652,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-52dd88,0.1791,low,4577.0,Pro,18.2,0.7310295689348059,17,1.0,0.0,10.11111111111111,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-c4ea60,0.1762,low,882.0,Enterprise,17.7,0.870253164556962,25,5.0,1.0,9.384615384615383,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-526d93,0.1753,low,8557.0,Basic,5.4,1.0843828715365238,51,4.0,3.0,9.787234042553193,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-2446e3,0.1685,low,5373.0,Pro,8.3,1.0990338164251208,38,2.0,1.0,10.0,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-e693b6,0.1684,low,1045.0,Enterprise,14.0,0.6956521739130435,22,1.0,1.0,11.192982456140353,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-56962b,0.1683,low,7987.0,Enterprise,4.6,1.053763440860215,24,4.0,1.0,8.916666666666666,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-7f6b86,0.1646,low,11741.0,Basic,13.1,1.1305084745762712,38,5.0,4.0,10.45945945945946,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-5b1bcd,0.159,low,14527.0,Pro,12.3,0.8085690744301016,5,3.0,2.0,10.053333333333333,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-271f46,0.1579,low,722.0,Pro,18.1,0.8219178082191781,49,1.0,0.0,9.625,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-2e3bad,0.1528,low,12139.0,Pro,13.4,0.8797554347826088,3,5.0,2.0,9.829268292682928,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-37f969,0.1486,low,5970.0,Enterprise,11.3,1.2286324786324787,27,5.0,2.0,9.655172413793103,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-1f7acb,0.1485,low,12736.0,Basic,13.0,0.937950937950938,8,6.0,3.0,9.56,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-ee42db,0.1431,low,2587.0,Enterprise,17.0,0.8690807799442898,9,4.0,2.0,9.093023255813954,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-84ebe4,0.1361,low,8955.0,Pro,16.8,1.0012771392081738,18,2.0,1.0,9.323529411764708,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-3793ee,0.1292,low,9751.0,Enterprise,10.4,0.9832061068702288,21,4.0,1.0,9.333333333333334,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-d5a319,0.1251,low,6169.0,Enterprise,15.2,1.09478672985782,7,1.0,0.0,10.148936170212766,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-fa3095,0.1251,low,13930.0,Basic,12.5,1.0953237410071943,6,3.0,2.0,10.08,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-e43bf7,0.122,low,8756.0,Pro,16.4,0.9145569620253164,6,3.0,2.0,9.25,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-5a184f,0.1211,low,2786.0,Enterprise,13.0,1.1056105610561056,41,3.0,1.0,10.23913043478261,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-5c046d,0.1143,low,18507.0,Basic,2.3,0.6317733990147784,4,1.0,0.0,10.30952380952381,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-94d3da,0.1081,low,8159.0,Basic,16.0,1.1198600174978126,14,4.0,2.0,9.604651162790695,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-5a215a,0.0974,low,17313.0,Enterprise,8.0,0.8624420401854714,11,3.0,1.0,10.128571428571428,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-98a59a,0.0963,low,11144.0,Enterprise,13.0,0.9855072463768116,52,2.0,1.0,10.125,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-de58ca,0.0955,low,7164.0,Enterprise,17.4,0.6948356807511737,21,4.0,1.0,10.28888888888889,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-794a0b,0.0822,low,6169.0,Basic,13.8,0.862093352192362,3,0.0,0.0,8.5,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-1e50e0,0.0535,low,3781.0,Pro,18.3,1.395973154362416,25,0.0,0.0,9.72222222222222,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-91e948,0.0521,low,8159.0,Basic,13.6,1.1702127659574468,3,0.0,0.0,10.11111111111111,nurture,Risque faible / Valeur élevée,Programme de fidélisation VIP + upsell ciblé
+A-410e86,0.6966,medium,0.0,Basic,0.0,0.983050847457627,6,5.0,1.0,9.814814814814817,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-44dc83,0.6946,medium,0.0,Basic,3.5,1.239530988274707,7,7.0,4.0,10.26086956521739,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-9a532a,0.6942,medium,0.0,Enterprise,1.1,1.1517857142857142,40,2.0,1.0,9.6875,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-5f2961,0.6878,medium,0.0,Basic,0.0,0.958057395143488,7,1.0,1.0,9.705882352941176,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-bcbe98,0.6849,medium,0.0,Enterprise,2.1,0.8530092592592593,3,7.0,4.0,9.596153846153848,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-118d55,0.6817,medium,0.0,Basic,0.0,0.8489411764705883,4,3.0,1.0,10.058823529411764,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-e40f45,0.6798,medium,0.0,Pro,4.6,0.9530355097365406,3,7.0,4.0,9.057142857142855,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-cbd1a3,0.6778,medium,0.0,Basic,0.0,1.0216216216216216,10,4.0,1.0,10.30952380952381,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-4bfa33,0.6745,medium,0.0,Basic,0.0,1.0047846889952152,24,4.0,3.0,8.714285714285714,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-42e5e1,0.6734,medium,19.0,Pro,2.4,0.8039603960396039,1,3.0,2.0,10.147058823529411,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-78f02b,0.6677,medium,0.0,Enterprise,0.0,0.9767441860465116,66,3.0,1.0,10.72222222222222,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-5f7781,0.6675,medium,418.0,Pro,1.1,0.9609375,19,2.0,2.0,10.5625,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-c43359,0.6673,medium,0.0,Pro,0.0,1.792022792022792,31,3.0,3.0,9.871794871794872,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-9174e0,0.6625,medium,0.0,Basic,0.0,1.073345259391771,11,1.0,0.0,10.063492063492063,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-b179bf,0.6606,medium,0.0,Basic,0.0,1.2467924528301888,8,5.0,3.0,10.078947368421051,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-c9bb3e,0.658,medium,490.0,Pro,6.0,0.9388609715242884,5,5.0,4.0,10.386363636363637,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-5b4ebb,0.6538,medium,399.0,Basic,2.7,0.9727626459143968,7,4.0,0.0,9.830769230769231,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-956988,0.6517,medium,0.0,Enterprise,0.0,0.9628820960698692,6,1.0,0.0,9.26984126984127,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-bb1486,0.6501,medium,0.0,Basic,0.0,1.0380622837370244,6,3.0,2.0,9.717948717948715,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-50bb9f,0.6449,medium,343.0,Pro,2.3,0.8571428571428572,54,7.0,3.0,11.590909090909092,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-b07346,0.6437,medium,0.0,Pro,0.0,1.006711409395973,69,2.0,1.0,9.9375,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-65c341,0.6407,medium,539.0,Pro,7.5,1.0546875,15,5.0,4.0,10.72972972972973,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-53f4e3,0.6392,medium,418.0,Enterprise,3.5,0.9811827956989246,6,5.0,5.0,9.263157894736842,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-adc1f3,0.6378,medium,0.0,Pro,1.7,1.0191570881226053,68,3.0,2.0,9.333333333333334,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-c37601,0.6355,medium,0.0,Basic,0.0,1.0550397877984086,35,4.0,2.0,10.24390243902439,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-0158bb,0.6337,medium,171.0,Basic,4.1,0.9149159663865546,10,1.0,1.0,10.272727272727272,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-fb186e,0.6328,medium,0.0,Basic,0.0,0.8125,4,6.0,2.0,10.333333333333334,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-751c58,0.6272,medium,342.0,Basic,2.1,0.8461779448621554,3,4.0,0.0,10.488888888888887,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-5b051a,0.6225,medium,418.0,Enterprise,0.4,1.1616161616161615,37,1.0,1.0,10.166666666666666,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-2e4581,0.61,medium,0.0,Basic,0.0,1.04199604743083,3,1.0,1.0,9.775510204081632,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-3ce5b8,0.6097,medium,152.0,Basic,9.6,0.8349917081260365,7,8.0,5.0,10.340909090909092,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-31ab9a,0.6063,medium,0.0,Pro,6.3,1.0166666666666666,1,6.0,3.0,10.03225806451613,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-5c9849,0.6048,medium,0.0,Basic,0.0,1.1595505617977528,72,4.0,2.0,10.386363636363637,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-702032,0.6002,medium,0.0,Pro,5.3,0.6447963800904978,1,4.0,1.0,10.91304347826087,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-6843f2,0.5992,medium,0.0,Enterprise,0.0,1.2365650969529085,10,2.0,1.0,10.317073170731708,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-4437e4,0.5991,medium,0.0,Enterprise,10.5,1.1533646322378717,8,4.0,2.0,9.710526315789474,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-3cc791,0.5987,medium,294.0,Enterprise,8.0,0.8194070080862533,17,5.0,3.0,9.595238095238097,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-d42431,0.597,medium,418.0,Enterprise,3.7,1.1689560439560438,1,4.0,3.0,10.0,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-443f6f,0.5959,medium,0.0,Basic,0.0,1.0482587064676616,31,3.0,1.0,9.395833333333334,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-76fa4d,0.5934,medium,0.0,Pro,0.0,0.9959349593495936,53,4.0,2.0,9.833333333333334,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-1d5444,0.5867,medium,0.0,Basic,6.4,0.99268018018018,5,1.0,1.0,10.31372549019608,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-c70870,0.5867,medium,0.0,Basic,0.0,1.2913223140495869,47,5.0,1.0,9.88888888888889,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-9badbd,0.5838,medium,0.0,Enterprise,3.1,1.0328256302521008,11,4.0,3.0,10.435483870967742,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-0354fe,0.5734,medium,0.0,Basic,0.0,0.72265625,79,2.0,1.0,10.23076923076923,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-bf7919,0.5733,medium,0.0,Pro,0.0,0.88,30,1.0,0.0,10.125,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-503d5a,0.5722,medium,294.0,Enterprise,11.4,1.0120481927710845,9,7.0,4.0,9.891304347826088,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-4f18f0,0.5659,medium,0.0,Pro,5.2,0.832271762208068,20,5.0,2.0,9.49056603773585,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-039727,0.5646,medium,0.0,Pro,0.0,1.1113569321533925,4,0.0,0.0,10.477611940298509,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-d40bf7,0.5621,medium,0.0,Basic,0.0,1.1909795630725863,15,1.0,1.0,10.34,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-b48f73,0.5599,medium,0.0,Pro,0.0,0.8928571428571429,12,3.0,2.0,9.261904761904765,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-2d4502,0.5514,medium,0.0,Basic,5.1,0.8276116648209672,12,3.0,2.0,9.911111111111111,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-202b67,0.5503,medium,539.0,Pro,6.2,0.925974025974026,19,4.0,3.0,9.833333333333334,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-692f18,0.5497,medium,0.0,Basic,6.1,0.8046053507254093,6,1.0,1.0,10.210526315789474,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-922109,0.5475,medium,392.0,Pro,6.3,1.0795262267343486,4,3.0,1.0,10.32857142857143,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-c16b88,0.5458,medium,0.0,Enterprise,6.8,1.0203703703703704,11,3.0,2.0,9.51063829787234,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-117171,0.5433,medium,0.0,Basic,0.0,1.011513157894737,35,5.0,2.0,10.157894736842104,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-6da850,0.541,medium,245.0,Pro,11.8,0.978441127694859,5,3.0,2.0,10.194029850746269,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-029f69,0.5406,medium,285.0,Basic,4.8,0.962097611630322,8,2.0,1.0,9.3875,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-c1dfe1,0.5338,medium,494.0,Pro,11.2,0.5907692307692308,4,3.0,2.0,9.8,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-65aeb5,0.5254,medium,441.0,Pro,8.0,0.9165617128463476,8,2.0,1.0,9.551020408163266,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-9f2731,0.5249,medium,0.0,Enterprise,0.0,0.8986486486486487,41,0.0,0.0,10.4,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-f6b2fb,0.5219,medium,437.0,Basic,4.3,1.0459061322370675,12,5.0,2.0,9.76,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-ffc04f,0.5167,medium,0.0,Pro,3.8,1.1422064777327936,9,7.0,3.0,10.216216216216216,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-d4e0d4,0.513,medium,0.0,Basic,0.0,1.1416871416871417,30,4.0,1.0,10.106382978723405,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-e36807,0.5093,medium,494.0,Pro,4.0,0.75,2,2.0,1.0,9.153846153846152,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-bb3bd4,0.5088,medium,437.0,Basic,5.9,1.121311475409836,20,9.0,4.0,10.379310344827584,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-751bd4,0.5085,medium,190.0,Pro,0.4,1.5918367346938778,78,4.0,3.0,8.857142857142858,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-f51f16,0.5072,medium,38.0,Enterprise,7.4,0.9210097719869706,16,4.0,3.0,10.484848484848484,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-afa505,0.5045,medium,0.0,Basic,8.8,0.925,12,4.0,2.0,9.857142857142858,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-b2225d,0.5043,medium,0.0,Basic,6.0,1.1022267206477732,6,2.0,2.0,9.318181818181818,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-798a3f,0.5037,medium,0.0,Enterprise,9.2,0.9219858156028368,2,4.0,4.0,9.333333333333334,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-b9eed8,0.4996,medium,323.0,Basic,6.5,1.3225108225108224,17,5.0,2.0,10.18867924528302,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-eb7c38,0.4988,medium,0.0,Enterprise,5.7,1.0781358281358282,7,5.0,2.0,9.9672131147541,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-c45b23,0.4974,medium,0.0,Basic,9.1,1.0512114537444934,11,2.0,2.0,9.944444444444445,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-354f12,0.4961,medium,199.0,Pro,4.1,1.0,97,2.0,0.0,11.375,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-bcf664,0.4844,medium,114.0,Pro,15.5,0.9263010827803004,10,4.0,3.0,10.369565217391305,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-18793f,0.4732,medium,0.0,Basic,0.0,1.011111111111111,8,5.0,2.0,10.022222222222222,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-034368,0.4718,medium,494.0,Enterprise,9.6,1.134874759152216,1,5.0,2.0,9.4,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-4e631b,0.4718,medium,418.0,Enterprise,6.5,1.1378746594005449,2,2.0,1.0,10.365853658536585,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-40a557,0.4676,medium,0.0,Pro,8.7,1.0280373831775702,15,5.0,2.0,10.742857142857142,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-cc8c8f,0.4671,medium,437.0,Enterprise,3.4,0.9731437598736176,42,2.0,2.0,9.56,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-249769,0.4638,medium,399.0,Enterprise,3.8,0.8558951965065502,19,1.0,1.0,10.10909090909091,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-4e960a,0.4632,medium,228.0,Enterprise,7.8,1.1035087719298249,7,5.0,2.0,10.35,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-1e6fc3,0.4616,medium,0.0,Pro,8.7,1.098901098901099,20,5.0,3.0,9.28,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-a8d89d,0.4456,medium,247.0,Pro,9.7,0.8498789346246973,1,2.0,0.0,10.26530612244898,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-462d45,0.4451,medium,0.0,Enterprise,8.5,1.0359589041095891,2,3.0,3.0,9.333333333333334,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-ef84cf,0.4419,medium,152.0,Enterprise,6.7,1.051401869158879,10,3.0,1.0,10.791666666666666,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-2922b6,0.4418,medium,0.0,Basic,0.0,1.3043478260869568,51,0.0,0.0,10.533333333333331,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-4c6f11,0.4416,medium,456.0,Pro,6.1,1.072072072072072,33,3.0,3.0,11.0,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-b44e3e,0.4388,medium,0.0,Basic,7.1,1.0573426573426574,5,3.0,2.0,10.303030303030305,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-ba6516,0.4316,medium,0.0,Pro,8.7,1.109170305676856,14,5.0,1.0,10.636363636363637,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-8b25f2,0.4266,medium,190.0,Pro,7.4,1.1798561151079137,3,2.0,0.0,10.404255319148936,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-7c5768,0.4254,medium,0.0,Enterprise,6.9,1.1949685534591197,32,3.0,2.0,9.902439024390244,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-59f724,0.4243,medium,0.0,Enterprise,9.0,1.0755441741357237,2,3.0,2.0,10.283333333333331,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-1b9609,0.4235,medium,323.0,Enterprise,10.0,0.8160919540229886,40,3.0,2.0,9.285714285714286,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-f97b9a,0.4184,medium,0.0,Pro,12.7,0.9176658673061552,19,6.0,3.0,10.063829787234043,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-016043,0.4158,medium,0.0,Basic,2.0,0.9819121447028424,27,2.0,2.0,10.166666666666666,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-e89151,0.41,medium,152.0,Pro,10.6,0.8879892037786775,11,1.0,0.0,10.44,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-02cd81,0.4046,medium,0.0,Basic,6.1,0.9553264604810998,2,3.0,2.0,9.6,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-df10db,0.4034,medium,266.0,Enterprise,13.2,1.1025641025641026,5,2.0,0.0,10.928571428571429,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-157070,0.4013,medium,513.0,Pro,9.7,1.1623632385120348,7,2.0,1.0,9.88888888888889,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-1b707d,0.3992,low,152.0,Enterprise,10.6,1.1135684399282724,16,2.0,0.0,10.666666666666666,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-8145a0,0.3987,low,228.0,Basic,13.8,0.9126984126984128,5,5.0,2.0,10.771929824561404,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-3a5ad8,0.3963,low,0.0,Enterprise,9.5,1.1594594594594594,5,3.0,3.0,9.74468085106383,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-32fb14,0.3961,low,494.0,Enterprise,14.5,1.0843373493975903,44,5.0,3.0,10.454545454545457,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-1f0ac7,0.396,low,0.0,Basic,9.9,0.7125,5,2.0,1.0,9.36111111111111,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-a1bbb6,0.3959,low,392.0,Basic,17.5,0.986159169550173,20,3.0,3.0,9.625,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-832ec2,0.3894,low,0.0,Enterprise,9.0,0.9418352601156068,8,3.0,1.0,10.365853658536585,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-6c093d,0.3894,low,343.0,Basic,17.1,0.650197628458498,13,3.0,2.0,10.27777777777778,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-aa9511,0.3841,low,0.0,Pro,11.7,0.9707112970711296,11,2.0,2.0,9.925925925925926,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-4e0e85,0.3781,low,0.0,Enterprise,7.5,0.8288288288288288,86,2.0,1.0,9.583333333333334,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-186a44,0.378,low,380.0,Enterprise,13.3,0.7926267281105991,46,6.0,4.0,9.666666666666666,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-474ad4,0.375,low,392.0,Basic,9.9,1.009573542210618,9,3.0,1.0,9.6,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-098560,0.3749,low,133.0,Enterprise,9.7,0.929951690821256,12,1.0,1.0,10.229166666666666,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-39b19f,0.3736,low,0.0,Enterprise,19.3,1.0555914673561733,3,5.0,3.0,9.679245283018869,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-eafc6e,0.3644,low,0.0,Pro,13.8,0.8858267716535434,6,1.0,0.0,9.3,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-1e1b80,0.3609,low,0.0,Enterprise,11.7,0.8704326923076924,2,6.0,4.0,10.016949152542374,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-337bc1,0.3512,low,0.0,Pro,14.0,1.0329113924050632,4,2.0,1.0,9.91891891891892,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-9208f0,0.3472,low,0.0,Pro,16.6,0.8363844393592678,18,7.0,1.0,9.959183673469388,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-45ce7a,0.3471,low,304.0,Enterprise,13.5,0.8838526912181303,18,4.0,0.0,10.88888888888889,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-9123ac,0.3469,low,441.0,Pro,11.2,0.8877551020408164,29,4.0,2.0,10.1,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-dec005,0.3456,low,399.0,Pro,11.5,1.100323624595469,22,2.0,1.0,8.976190476190476,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-a7bd4b,0.3402,low,342.0,Enterprise,18.5,0.9676375404530744,10,5.0,4.0,10.5,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-328bd0,0.3392,low,342.0,Enterprise,13.7,0.9913217623497996,5,5.0,2.0,9.5,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-0f3e88,0.3332,low,323.0,Basic,13.9,1.100789313904068,8,2.0,0.0,10.08695652173913,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-4ae22a,0.3291,low,532.0,Pro,4.1,1.2666666666666666,20,3.0,1.0,10.266666666666667,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-ac14bb,0.3291,low,532.0,Enterprise,12.2,0.885193982581156,9,2.0,1.0,9.653061224489797,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-54ecc2,0.3255,low,114.0,Enterprise,13.5,1.1330472103004292,18,4.0,2.0,10.784313725490197,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-940b8b,0.3228,low,0.0,Basic,6.0,0.9429223744292238,6,2.0,1.0,10.323529411764708,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-f446b6,0.3202,low,95.0,Pro,16.2,0.822695035460993,65,7.0,5.0,9.470588235294118,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-92a333,0.3181,low,171.0,Enterprise,13.9,0.9721518987341772,4,4.0,1.0,9.827586206896552,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-e888d1,0.3167,low,266.0,Pro,16.7,1.001861042183623,24,5.0,3.0,10.608695652173912,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-69fad4,0.3163,low,0.0,Basic,14.3,1.0242825607064017,33,4.0,1.0,10.4375,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-9b9fe9,0.3138,low,245.0,Basic,11.5,0.9308080808080808,7,3.0,1.0,10.270833333333334,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-439b2f,0.3123,low,76.0,Enterprise,6.8,1.1343283582089552,60,2.0,1.0,8.5,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-8ed5dd,0.308,low,437.0,Enterprise,13.8,1.1321016166281754,11,5.0,3.0,10.208333333333334,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-2edab2,0.304,low,323.0,Enterprise,10.3,0.8905263157894737,43,4.0,1.0,10.414634146341465,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-7d514c,0.3027,low,0.0,Enterprise,7.6,1.157960199004975,25,2.0,1.0,10.738095238095235,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-c608c8,0.3003,low,95.0,Pro,15.1,1.1185410334346504,25,2.0,0.0,10.416666666666666,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-484819,0.3002,low,418.0,Pro,19.3,0.9955035971223022,5,5.0,3.0,10.290322580645162,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-726cfa,0.2954,low,0.0,Pro,14.6,1.0869565217391306,7,3.0,2.0,10.232558139534884,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-417d2f,0.2946,low,0.0,Pro,14.9,1.027027027027027,7,4.0,3.0,10.317460317460318,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-313be3,0.2928,low,0.0,Enterprise,10.2,1.2668120683387858,12,3.0,3.0,9.958333333333334,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-e1b9cd,0.2912,low,0.0,Pro,18.4,0.9176319176319176,5,1.0,1.0,10.578947368421051,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-d792a6,0.2844,low,0.0,Enterprise,19.8,1.1416494845360825,3,3.0,2.0,10.135593220338984,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-b7724f,0.2827,low,190.0,Basic,16.0,1.267175572519084,19,2.0,1.0,9.857142857142858,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-02fac6,0.2787,low,418.0,Pro,11.4,1.1985915492957746,47,6.0,2.0,9.78048780487805,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-9ee962,0.2771,low,171.0,Basic,15.3,1.2628865979381445,7,3.0,1.0,11.243243243243244,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-c7e58b,0.273,low,0.0,Pro,13.1,1.0323529411764707,37,3.0,0.0,10.125,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-ac9111,0.2718,low,532.0,Pro,12.8,1.001584786053883,10,3.0,2.0,9.86111111111111,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-e19ff6,0.2673,low,0.0,Enterprise,13.8,0.8250000000000001,28,3.0,3.0,9.951219512195122,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-ccabf0,0.2658,low,199.0,Pro,10.8,1.247191011235955,21,4.0,2.0,10.238095238095235,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-00cac8,0.2573,low,392.0,Enterprise,12.5,0.9970817120622568,25,2.0,2.0,10.27777777777778,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-3b37d9,0.2566,low,0.0,Enterprise,17.7,0.6039963669391462,38,5.0,2.0,10.157894736842104,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-3b5cd1,0.253,low,0.0,Basic,12.1,1.0888252148997135,2,4.0,1.0,10.11904761904762,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-72799b,0.2506,low,0.0,Enterprise,10.5,0.8404864091559372,65,2.0,1.0,9.82,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-019782,0.2483,low,266.0,Enterprise,15.8,1.077319587628866,7,1.0,1.0,10.375,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-af0cd2,0.2483,low,361.0,Enterprise,20.6,1.003787878787879,40,3.0,1.0,9.964912280701755,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-297a2d,0.2481,low,513.0,Pro,13.6,1.0328638497652582,6,2.0,2.0,9.695652173913045,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-7f4db3,0.2446,low,0.0,Pro,18.7,1.0494791666666663,5,5.0,2.0,9.364864864864863,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-05d3b3,0.2436,low,0.0,Basic,14.7,0.9245562130177514,8,5.0,2.0,10.224137931034482,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-e51ec7,0.2395,low,0.0,Enterprise,10.2,0.7892293407613743,22,2.0,0.0,10.37837837837838,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-756192,0.2334,low,0.0,Basic,12.5,1.1339662447257384,15,3.0,2.0,9.655172413793103,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-e6afc1,0.2279,low,98.0,Pro,16.3,0.8224258289703317,7,0.0,0.0,9.666666666666666,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-659280,0.2235,low,247.0,Enterprise,10.2,1.1727799227799227,12,4.0,0.0,10.096153846153848,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-13466a,0.2087,low,171.0,Basic,10.4,1.0,96,2.0,2.0,9.27777777777778,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-2b9d3e,0.2004,low,532.0,Enterprise,12.8,1.375358166189112,27,3.0,2.0,9.974358974358974,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-f44180,0.1893,low,0.0,Pro,18.3,0.8860103626943006,38,2.0,1.0,10.0,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-6a4e2d,0.1817,low,494.0,Pro,16.1,1.1106161841128437,1,2.0,0.0,10.34,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-ff3c73,0.1797,low,399.0,Pro,17.9,0.857843137254902,31,2.0,1.0,10.029411764705882,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-10b8f2,0.1796,low,0.0,Basic,19.8,0.985378590078329,4,3.0,1.0,10.319148936170214,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-cb6cc6,0.175,low,247.0,Basic,17.4,0.9444444444444444,37,2.0,1.0,8.9,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-19b2c8,0.1663,low,0.0,Pro,15.4,1.0086206896551724,7,3.0,1.0,9.679245283018869,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
+A-cc98bc,0.1575,low,0.0,Basic,16.2,1.0382022471910113,53,3.0,1.0,10.604651162790695,monitor,Risque faible / Valeur faible,Aucune action prioritaire — surveillance passive
