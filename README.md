@@ -1,131 +1,153 @@
-# smartengine-groupe-9 - Prédiction de churn SaaS B2B
-
-## Contexte du projet
-
-Ce projet est réalisé dans le cadre du **MSc2 Manager Data Marketing – Kit 1 / Sprint 1**.
-
-L’objectif est de concevoir **smartEngine**, un système de **prédiction du churn client** pour l’entreprise fictive **RavenStack**, une plateforme SaaS B2B de gestion de projets destinée aux équipes techniques.
-
-Dans un modèle **SaaS (Software as a Service)**, les clients paient un abonnement mensuel ou annuel. Lorsqu’un client résilie son abonnement, cela crée une perte de revenus récurrents appelée **MRR (Monthly Recurring Revenue)**.
-
-Le projet vise à développer un système capable d’identifier les clients à risque de churn afin d’aider les équipes **Customer Success** à intervenir en amont.
+**Groupe 9 · MSc2 Manager Data Marketing**  
+Projet académique — 4 sprints · Méthodologie Scrum
 
 ---
 
-## Objectifs du projet
+## Présentation
 
-Les objectifs du projet smartEngine sont :
+**smartEngine** est un système de prédiction du churn client développé pour **RavenStack**, une plateforme SaaS B2B fictive. Le projet couvre l'ensemble de la chaîne data : exploration, nettoyage, modélisation, déploiement.
 
-* analyser les données clients fournies par RavenStack
-* identifier les signaux comportementaux précurseurs du churn
-* construire un **score prédictif de churn**
-* produire des analyses exploitables pour les équipes Customer Success
-* préparer le déploiement d’un système de monitoring et d’alertes
+**Problème métier** : dans un modèle SaaS, chaque client qui résilie entraîne une perte de MRR (Monthly Recurring Revenue). smartEngine identifie les comptes à risque avant qu'ils ne partent, pour permettre aux équipes Customer Success d'agir en amont.
+
+**Résultat final** : un dashboard Streamlit interactif qui affiche pour chaque compte client sa probabilité de churn, son segment d'action et une explication des facteurs de risque.
+
+---
+
+## Équipe
+
+Marcus - Florian - Mehdi - Sacha
+
+---
+
+## Lancer le projet
+
+```bash
+# 1. Installer les dépendances
+pip install -r requirements.txt
+
+# 2. Générer la segmentation risque/valeur
+python src/build_prioritization.py
+
+# 3. Lancer le dashboard
+streamlit run src/dashboard.py
+```
+
+> Les scripts de nettoyage et de modélisation (Sprints 2 et 3) s'exécutent dans l'ordre :
+> `clean_data.py` → `build_features.py` → `build_analytics.py` → `train_model.py` → `evaluate_model.py` → `generate_scores.py`
 
 ---
 
 ## Dataset
 
-Le projet utilise un dataset SaaS synthétique composé de **5 fichiers CSV interconnectés**.
+5 fichiers CSV synthétiques RavenStack — stockés dans `data/raw/` — **ne jamais modifier**.
 
-| Fichier                          | Description                          |
-| -------------------------------- | ------------------------------------ |
-| `ravenstack_accounts.csv`        | Informations sur les comptes clients |
-| `ravenstack_subscriptions.csv`   | Historique des abonnements           |
-| `ravenstack_feature_usage.csv`   | Utilisation des fonctionnalités      |
-| `ravenstack_support_tickets.csv` | Tickets de support                   |
-| `ravenstack_churn_events.csv`    | Événements de churn                  |
-
-Les données sont stockées dans :
-
-```
-data/raw/
-```
-
-Ces fichiers **ne doivent jamais être modifiés** et sont exclus du suivi Git via le fichier `.gitignore`.
+| Fichier | Contenu |
+|---------|---------|
+| `ravenstack_accounts.csv` | Informations sur les comptes clients |
+| `ravenstack_subscriptions.csv` | Historique des abonnements |
+| `ravenstack_feature_usage.csv` | Utilisation mensuelle des fonctionnalités |
+| `ravenstack_support_tickets.csv` | Tickets de support |
+| `ravenstack_churn_events.csv` | Événements de churn (variable cible) |
 
 ---
 
-## Stack technique
-
-Le projet repose sur la stack suivante :
-
-* **Gemini CLI** – orchestration d’agents IA depuis le terminal
-* **Python / pandas** – manipulation et analyse des données
-* **scikit-learn** – modélisation et machine learning
-* **Streamlit** – création d’interfaces web pour visualiser les résultats
-* **n8n** – automatisation de workflows
-* **GitHub** – gestion du code et collaboration
-
----
-
-## Organisation du projet
-
-Le projet est organisé selon la structure suivante :
+## Architecture du projet
 
 ```
-smartengine-groupe-9
+smartengine-groupe-9/
 │
 ├── .gemini/
 │   └── agents/
-│       └── data-explorer.md
+│       ├── data-explorer.md       # Sprint 1 — exploration
+│       ├── data-engineer.md       # Sprint 2 — nettoyage & transformation
+│       ├── model-trainer.md       # Sprint 3 — modélisation
+│       └── deployment-agent.md    # Sprint 4 — déploiement
 │
 ├── data/
-│   └── raw/
-│       └── fichiers CSV RavenStack
+│   ├── raw/                       # CSV bruts (jamais modifiés)
+│   └── processed/
+│       └── analytics.csv          # Table analytique Sprint 2 (500 lignes × 33 colonnes)
 │
 ├── docs/
-│   ├── exploration-florian/
-│   │   ├── notebooks/
-│   │   └── decouverte-dataset.md
-│   │
-│   ├── brief-client.md
-│   ├── dossier-conception.docx
-│   └── veille-outils.md
+│   ├── standups/                  # Comptes-rendus quotidiens
+│   ├── dossier-conception.docx    # Dossier de conception sections 1 à 4
+│   └── veille-outils.md           # Veille technologique Sprint 1
 │
 ├── outputs/
+│   ├── models/
+│   │   └── churn_model.joblib     # Modèle sauvegardé (Logistic Regression)
+│   ├── scores.csv                 # Scores de churn par compte (Sprint 3)
+│   ├── priorisation.csv           # Segmentation risque/valeur (Sprint 4)
+│   ├── recommandations.md         # Recommandations stratégiques (Sprint 4)
+│   ├── rapport-nettoyage.md       # Rapport de nettoyage (Sprint 2)
+│   ├── rapport-modele.md          # Rapport de modélisation (Sprint 3)
+│   └── feature_importances.png    # Graphique feature importances
 │
-├── .gitignore
-├── GEMINI.md
+├── src/
+│   ├── clean_data.py              # Nettoyage des données brutes
+│   ├── build_features.py          # Feature engineering
+│   ├── build_analytics.py         # Construction de la table analytique
+│   ├── train_model.py             # Entraînement des 3 algorithmes
+│   ├── evaluate_model.py          # Évaluation et analyse des biais
+│   ├── generate_scores.py         # Génération des scores par compte
+│   ├── build_prioritization.py    # Segmentation risque/valeur
+│   └── dashboard.py               # Dashboard Streamlit 3 vues
+│
+├── GEMINI.md                      # Configuration des agents IA
+├── requirements.txt               # Dépendances Python
 └── README.md
 ```
 
 ---
 
-## Méthodologie de travail
+## Résultats par sprint
 
-Le projet est réalisé en équipe selon la méthodologie **Scrum**, avec plusieurs sprints :
+### Sprint 1 — Exploration
+- Dépôt GitHub initialisé, structure du projet mise en place
+- Exploration des 5 CSV RavenStack, identification des variables clés
+- Veille outils (Gemini CLI, scikit-learn, Streamlit, pandas)
+- Agent `data-explorer.md` créé
 
-| Sprint   | Objectif                                           |
-| -------- | -------------------------------------------------- |
-| Sprint 1 | Mise en place du projet et exploration des données |
-| Sprint 2 | Nettoyage et préparation des données               |
-| Sprint 3 | Modélisation du churn                              |
-| Sprint 4 | Déploiement et dashboard                           |
+### Sprint 2 — Traitement des données
+- Nettoyage des 5 CSV (valeurs manquantes, doublons, types, outliers)
+- Table analytique construite : **500 comptes × 33 variables**
+- 15 variables comportementales créées (tendance d'usage, ratios, ancienneté)
+- Agent `data-engineer.md` créé
 
-Chaque membre de l’équipe travaille sur sa **branche Git personnelle**, puis les contributions sont fusionnées dans la branche `main`.
+### Sprint 3 — Modélisation
+- 3 algorithmes comparés : Logistic Regression, Random Forest, XGBoost
+- **Modèle retenu : Logistic Regression** (recall prioritisé — rater un churn coûte plus cher qu'une alerte à tort)
+- Gestion du déséquilibre des classes : `class_weight='balanced'`
+- Scores générés pour les 500 comptes avec 3 niveaux de risque (high / medium / low)
+- Agent `model-trainer.md` créé
+
+### Sprint 4 — Déploiement
+- Segmentation risque/valeur : matrice 2×2 (score de churn × MRR)
+- **22 comptes critiques** identifiés — 46 071 € de MRR menacé
+- Dashboard Streamlit 3 vues déployé (portefeuille, priorisation, fiche compte)
+- Recommandations stratégiques avec ROI estimé (~309 780 € net sur 12 mois)
+- Agent `deployment-agent.md` créé
 
 ---
 
-## Sprint 1 – Découverte du dataset
+## Stack technique
 
-Lors du premier sprint, les principales tâches sont :
-
-* mise en place du dépôt GitHub
-* rédaction du brief client
-* veille sur les outils de la stack
-* création d’un agent IA d’exploration des données
-* exploration du dataset RavenStack
-
-L’agent `data-explorer` permet d’analyser automatiquement les fichiers CSV afin d’identifier les variables pertinentes pour la prédiction du churn.
+| Outil | Usage |
+|-------|-------|
+| Python / pandas / numpy | Manipulation et analyse des données |
+| scikit-learn | Modélisation ML (Logistic Regression, Random Forest) |
+| XGBoost | 3e algorithme comparé |
+| imbalanced-learn | Gestion du déséquilibre des classes |
+| SHAP | Interprétabilité des prédictions individuelles |
+| joblib | Sauvegarde du modèle |
+| Streamlit | Dashboard interactif |
+| Plotly | Visualisations interactives |
+| Matplotlib / Seaborn | Graphiques d'évaluation du modèle |
+| Gemini CLI | Orchestration d'agents IA |
+| GitHub | Gestion du code et collaboration |
 
 ---
 
-## Auteurs
+## Backlog
 
-Projet réalisé par le **Groupe 9 – MSc2 Manager Data Marketing**.
-
-Ce dépôt contient l’ensemble des livrables du projet smartEngine.
-
-## Lien Backlog
-https://www.notion.so/Backlog-Sprint-1-smartEngine-3207cefd735e8024928ddb5b5a5c5226?source=copy_link
+[Backlog smartEngine — Notion](https://www.notion.so/Backlog-Sprint-2-smartEngine-3207cefd735e8024928ddb5b5a5c5226?source=copy_link)
